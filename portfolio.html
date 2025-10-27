@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grace Silva | Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-50 text-gray-900 font-sans scroll-smooth">
+
+  <!-- Navbar -->
+  <nav class="bg-blue-700 text-white fixed w-full z-10 shadow-md">
+    <div class="container mx-auto flex justify-between items-center px-6 py-3">
+      <h1 class="text-2xl font-bold">Grace Silva</h1>
+      <ul class="flex space-x-6">
+        <li><a href="#home" class="hover:text-yellow-300">Home</a></li>
+        <li><a href="#project" class="hover:text-yellow-300">Project</a></li>
+        <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="pt-32 pb-20 bg-gradient-to-b from-blue-700 to-blue-500 text-white">
+    <div class="container mx-auto flex flex-col md:flex-row items-center justify-center text-center md:text-left px-6 gap-10" data-aos="fade-up">
+      <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-lg border-4 border-yellow-300">
+        <img src="C:\Users\ajani\OneDrive\Desktop\Grace's File\EVD Portfolio\gvs.jpg" alt="Grace Silva Photo" class="w-full h-full object-cover">
+      </div>
+      <div>
+        <h2 class="text-4xl font-bold mb-2">Hi, I'm <span class="text-yellow-300">Grace Silva</span></h2>
+        <p class="text-lg mb-4">Aspiring Game Developer</p>
+        <p class="max-w-xl text-gray-100 mb-6">Welcome to my portfolio! I love creating immersive and thrilling games that challenge players and spark excitement. Here’s my featured project — <span class="font-semibold">Final Horde</span>.</p>
+        <a href="#project" class="bg-yellow-400 text-blue-900 px-6 py-3 rounded-full font-semibold hover:bg-yellow-300 transition">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Project -->
+  <section id="project" class="py-16 bg-white">
+    <div class="container mx-auto px-6 text-center">
+      <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">Final Horde</h2>
+      <p class="text-gray-700 max-w-2xl mx-auto mb-8" data-aos="fade-up" data-aos-delay="100">
+        <strong>Final Horde</strong> is a zombie survival game where players endure waves of undead enemies in a post-apocalyptic world. Use weapons, traps, and strategy to survive the onslaught and fight for humanity’s last hope.
+      </p>
+
+      <div class="max-w-3xl mx-auto bg-gray-100 rounded-2xl shadow-lg overflow-hidden" data-aos="zoom-in">
+        <img src="c:\Users\ajani\OneDrive\Desktop\Grace's File\EVD Portfolio\gamephoto.jpeg" alt="Final Horde Screenshot" class="w-full h-64 object-cover">
+        <div class="p-6">
+          <h3 class="text-xl font-semibold mb-2">Game Overview</h3>
+          <p class="text-sm text-gray-600 mb-4">A 3D survival shooter featuring realistic maps, AI-driven zombies, and weapon upgrades. Players must manage health, ammo, and resources to survive each wave of the horde.</p>
+          <a href="https://www.roblox.com/games/123051230205082/" target="_blank" class="text-blue-700 hover:underline">🎮 Play Game →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-16 bg-gradient-to-b from-blue-600 to-blue-800 text-white text-center">
+    <div data-aos="fade-up">
+      <h2 class="text-3xl font-bold mb-4">Contact Me</h2>
+      <p class="mb-8 text-lg">Let’s connect on social media or through email for collaboration and future projects!</p>
+      
+      <div class="flex justify-center space-x-6 text-3xl">
+        <a href="https://facebook.com/yourprofile" target="_blank" class="hover:text-yellow-300"><i class="fab fa-facebook"></i></a>
+        <a href="https://instagram.com/yourprofile" target="_blank" class="hover:text-yellow-300"><i class="fab fa-instagram"></i></a>
+        <a href="mailto:gracesilva@example.com" class="hover:text-yellow-300"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-900 text-gray-200 text-center py-4">
+    <p>&copy; 2025 Grace Silva | Final Horde Portfolio</p>
+  </footer>
+
+  <script>
+    AOS.init({ duration: 800, offset: 120 });
+  </script>
+</body>
+</html>
