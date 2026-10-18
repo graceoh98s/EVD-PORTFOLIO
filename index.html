@@ -1,84 +1,851 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grace Silva | Portfolio</title>
-  <script src="https://cdn.tailwindcss.com"></script>
-  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Grace V. Silva — Editorial IT Folio</title>
+<!-- Google Fonts & Material Symbols -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Plus+Jakarta+Sans:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "outline": "#aa8986",
+            "tertiary-fixed-dim": "#ffb4ac",
+            "tertiary": "#ffb4ac",
+            "on-primary-container": "#5c0008",
+            "inverse-surface": "#e4e1e7",
+            "secondary-container": "#881d24",
+            "secondary-fixed": "#ffdad8",
+            "surface-container-high": "#2a292e",
+            "on-primary-fixed": "#410004",
+            "surface": "#131317",
+            "on-surface-variant": "#e4beba",
+            "on-background": "#e4e1e7",
+            "on-error-container": "#ffdad6",
+            "tertiary-container": "#f55e55",
+            "surface-tint": "#ffb3ad",
+            "primary-container": "#ff5450",
+            "on-tertiary-fixed-variant": "#8e1214",
+            "on-surface": "#e4e1e7",
+            "error-container": "#93000a",
+            "inverse-on-surface": "#303034",
+            "secondary-fixed-dim": "#ffb3b0",
+            "on-secondary-fixed": "#410006",
+            "on-tertiary": "#690007",
+            "on-secondary": "#670211",
+            "surface-bright": "#39393d",
+            "on-tertiary-fixed": "#410002",
+            "on-primary-fixed-variant": "#930013",
+            "secondary": "#ffb3b0",
+            "surface-container-highest": "#353439",
+            "surface-variant": "#353439",
+            "on-secondary-fixed-variant": "#881d24",
+            "surface-container-lowest": "#0e0e12",
+            "on-secondary-container": "#ff9996",
+            "primary-fixed-dim": "#ffb3ad",
+            "on-tertiary-container": "#5c0005",
+            "on-error": "#690005",
+            "tertiary-fixed": "#ffdad6",
+            "surface-container-low": "#1b1b1f",
+            "on-primary": "#68000a",
+            "surface-dim": "#131317",
+            "primary": "#ffb3ad",
+            "background": "#131317",
+            "error": "#ffb4ab",
+            "inverse-primary": "#b91c24",
+            "primary-fixed": "#ffdad7",
+            "outline-variant": "#5b403e",
+            "surface-container": "#1f1f23"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "gutter": "2rem",
+            "space-lg": "2rem",
+            "space-xs": "0.375rem",
+            "margin-mobile": "1.25rem",
+            "space-xl": "3.5rem",
+            "space-md": "1.25rem",
+            "space-sm": "0.75rem",
+            "margin": "4rem",
+            "gutter-mobile": "1rem"
+          },
+          "fontFamily": {
+            "body-md": ["Plus Jakarta Sans"],
+            "title-editorial": ["Plus Jakarta Sans"],
+            "display-hero": ["Bodoni Moda"],
+            "headline-lg-mobile": ["Bodoni Moda"],
+            "headline-sm": ["Bodoni Moda"],
+            "display-hero-mobile": ["Bodoni Moda"],
+            "caption": ["Plus Jakarta Sans"],
+            "label-tag": ["Space Grotesk"],
+            "headline-md": ["Bodoni Moda"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Bodoni Moda"]
+          },
+          "fontSize": {
+            "body-md": ["1rem", { "lineHeight": "1.625rem", "letterSpacing": "0em", "fontWeight": "400" }],
+            "title-editorial": ["1.25rem", { "lineHeight": "1.75rem", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "display-hero": ["4.5rem", { "lineHeight": "5rem", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "0em", "fontWeight": "500" }],
+            "headline-sm": ["1.5rem", { "lineHeight": "2rem", "letterSpacing": "0em", "fontWeight": "500" }],
+            "display-hero-mobile": ["2.75rem", { "lineHeight": "3.25rem", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "caption": ["0.75rem", { "lineHeight": "1.125rem", "letterSpacing": "0.02em", "fontWeight": "400" }],
+            "label-tag": ["0.75rem", { "lineHeight": "1rem", "letterSpacing": "0.08em", "fontWeight": "500" }],
+            "headline-md": ["2rem", { "lineHeight": "2.5rem", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-lg": ["1.125rem", { "lineHeight": "1.875rem", "letterSpacing": "0em", "fontWeight": "400" }],
+            "body-sm": ["0.875rem", { "lineHeight": "1.375rem", "letterSpacing": "0.01em", "fontWeight": "400" }],
+            "headline-lg": ["3rem", { "lineHeight": "3.5rem", "letterSpacing": "-0.015em", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+      display: inline-block;
+      vertical-align: middle;
+      line-height: 1;
+    }
+    html {
+      scroll-behavior: smooth; scroll-padding-top: 100px;
+    }
+    ::selection {
+      background-color: #881d24;
+      color: #ffdad8;
+    }
+    body {
+  position: relative;
+  isolation: isolate;
+  background-color: #0e0e12;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(14, 14, 18, 0.85), rgba(14, 14, 18, 0.85)),
+    url("assets/luffy.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+  </style>
 </head>
+<body class="bg-surface-container-lowest text-on-surface antialiased font-body-md text-body-md min-h-screen selection:bg-secondary-container selection:text-secondary-fixed">
+<!-- TopAppBar Component (from Shared Components JSON) -->
+<header class="bg-surface/90 dark:bg-surface/90 backdrop-blur-md docked full-width top-0 sticky z-50 border-b border-outline-variant/30 dark:border-outline-variant/30 flat no shadows">
+<div class="flex justify-between items-center w-full px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-4">
+<div class="flex items-center gap-3">
+<a class="font-headline-sm text-headline-sm text-on-surface dark:text-on-surface tracking-tight font-medium hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#home">
+          GVS — PORTFOLIO
+        </a>
+</div>
+<!-- Desktop Navigation Links -->
+<nav aria-label="Desktop Navigation" class="hidden md:flex items-center gap-8 text-label-tag font-label-tag uppercase tracking-widest">
+<a class="text-primary dark:text-primary font-medium hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#home">Home</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-normal hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#about">About</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-normal hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#skills">Skills</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-normal hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#projects">Featured Project</a>
+<a class="text-on-surface-variant dark:text-on-surface-variant font-normal hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<!-- Trailing Action & Mobile Menu Toggle -->
+<div class="flex items-center gap-4">
 
-<body class="bg-gray-50 text-gray-900 font-sans scroll-smooth">
+<button aria-label="Open Navigation Menu" class="md:hidden text-on-surface hover:text-primary focus:outline-none p-1 transition-all duration-200 active:opacity-80" id="menu-toggle-btn">
+<span class="material-symbols-outlined text-2xl">menu</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Mobile Backdrop Overlay -->
+<div aria-hidden="true" class="fixed inset-0 bg-surface-container-lowest/80 backdrop-blur-sm z-40 hidden transition-opacity duration-300 opacity-0" id="drawer-backdrop"></div>
+<!-- NavigationDrawer Component (from Shared Components JSON) -->
+<aside aria-label="Mobile Navigation Drawer" class="fixed inset-y-0 right-0 w-80 z-50 bg-surface-container-low dark:bg-surface-container-low border-l border-outline-variant/30 dark:border-outline-variant/30 shadow-2xl transform translate-x-full transition-transform duration-300 ease-out flex flex-col h-full p-space-md justify-between" id="nav-drawer">
+<!-- Drawer Header -->
+<div class="flex flex-col gap-4">
+<div class="flex justify-between items-center border-b border-outline-variant/20 pb-4">
+<div>
+<span class="text-label-tag font-label-tag uppercase tracking-widest text-primary block">Editorial IT Folio</span>
+<h2 class="text-title-editorial font-title-editorial text-on-surface">Grace V. Silva</h2>
+<p class="text-caption font-caption text-on-surface-variant">BSIT Student • Cebu Eastern College</p>
+</div>
+<button aria-label="Close navigation" class="text-on-surface-variant hover:text-primary p-2 focus:outline-none" id="menu-close-btn">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</div>
+<!-- Drawer Nav Items -->
+<nav class="flex flex-col gap-2 mt-2">
+<a class="drawer-link flex items-center justify-between text-primary dark:text-primary border-l-2 border-primary dark:border-primary pl-3 font-semibold bg-surface-container dark:bg-surface-container py-2.5 rounded-r hover:bg-surface-container-highest dark:hover:bg-surface-container-highest hover:text-primary transition-colors duration-200 active:scale-[0.99]" href="#home">
+<span class="text-body-sm font-body-sm">Home</span>
+<span class="material-symbols-outlined text-sm pr-2">north_east</span>
+</a>
+<a class="drawer-link flex items-center justify-between text-on-surface dark:text-on-surface pl-3 font-normal py-2.5 rounded hover:bg-surface-container-highest dark:hover:bg-surface-container-highest hover:text-primary transition-colors duration-200 active:scale-[0.99]" href="#about">
+<span class="text-body-sm font-body-sm">About</span>
+<span class="material-symbols-outlined text-sm pr-2">person</span>
+</a>
+<a class="drawer-link flex items-center justify-between text-on-surface dark:text-on-surface pl-3 font-normal py-2.5 rounded hover:bg-surface-container-highest dark:hover:bg-surface-container-highest hover:text-primary transition-colors duration-200 active:scale-[0.99]" href="#skills">
+<span class="text-body-sm font-body-sm">Skills</span>
+<span class="material-symbols-outlined text-sm pr-2">terminal</span>
+</a>
+<a class="drawer-link flex items-center justify-between text-on-surface dark:text-on-surface pl-3 font-normal py-2.5 rounded hover:bg-surface-container-highest dark:hover:bg-surface-container-highest hover:text-primary transition-colors duration-200 active:scale-[0.99]" href="#projects">
+<span class="text-body-sm font-body-sm">Featured Project</span>
+<span class="material-symbols-outlined text-sm pr-2">menu_book</span>
+</a>
+<a class="drawer-link flex items-center justify-between text-on-surface dark:text-on-surface pl-3 font-normal py-2.5 rounded hover:bg-surface-container-highest dark:hover:bg-surface-container-highest hover:text-primary transition-colors duration-200 active:scale-[0.99]" href="#contact">
+<span class="text-body-sm font-body-sm">Contact</span>
+<span class="material-symbols-outlined text-sm pr-2">mail</span>
+</a>
+</nav>
+</div>
+<!-- Drawer Footer Metadata -->
+<div class="border-t border-outline-variant/20 pt-4 text-caption font-caption text-on-surface-variant flex flex-col gap-1">
+<span class="text-label-tag font-label-tag tracking-wider uppercase text-outline">Issue 2026 // CEC</span>
+<p>Cebu Eastern College • BS Information Technology</p>
+</div>
+</aside>
+<main class="w-full">
+<!-- HOME SECTION -->
+<section class="min-h-[85vh] flex flex-col justify-center border-b border-outline-variant/20 px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-16 md:py-24" id="home">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-center">
+<div class="md:col-span-4 flex justify-center pb-6">
+<div class="relative w-60 lg:w-64">
+<div class="absolute -inset-4 bg-red-500/20 blur-2xl" style="border-radius:50%" aria-hidden="true"></div>
+<div class="absolute inset-0 border border-red-400/50 rotate-6" style="border-radius:50%" aria-hidden="true"></div>
+<div class="relative p-2 bg-surface-container-low border border-outline-variant/30 shadow-xl" style="border-radius:50%">
+<img src="assets/grace.jpg" alt="Grace V. Silva" class="w-full h-60 lg:h-64 object-cover object-top" style="border-radius:50%" />
+</div></div></div>
+<div class="md:col-span-8 min-w-0 flex flex-col gap-5">
+<p class="text-label-tag font-label-tag uppercase tracking-widest text-primary">Student Portfolio</p>
+<h1 class="font-display-hero text-on-surface text-4xl lg:text-6xl leading-tight tracking-tight">Grace V. Silva</h1>
+<h2 class="text-xl lg:text-2xl font-headline-sm text-secondary-fixed-dim">IT Student &amp; Creative Design Enthusiast</h2>
+<div class="border-l-2 border-primary-container pl-4">
+<p class="text-body-sm font-body-sm text-on-surface font-medium">Cebu Eastern College</p>
+<p class="text-body-sm font-body-sm text-on-surface-variant mt-1">Bachelor of Science in Information Technology</p>
+</div>
+<p class="text-body-lg font-body-lg text-on-surface-variant leading-relaxed max-w-2xl">I’m an Information Technology student who enjoys creating magazine layouts, banners, and graphics using PixelLab. I also use Canva for basic editing and am developing my coding skills.</p>
+<div class="flex flex-wrap gap-4 mt-3">
+<a href="#projects" class="inline-flex items-center gap-2 bg-secondary-container hover:bg-primary-container text-white px-6 py-3 rounded-lg font-semibold">View My Work <span class="material-symbols-outlined text-lg">north_east</span></a>
+<a href="#about" class="inline-flex items-center border border-outline-variant/30 hover:border-primary px-6 py-3 rounded-lg text-on-surface hover:text-primary">About Me</a>
+</div></div></div></section>
+<!-- ABOUT SECTION -->
+<section class="border-b border-outline-variant/20 px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-16 md:py-24" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Section Marker -->
+<div class="lg:col-span-3 flex flex-col gap-2">
 
-  <!-- Navbar -->
-  <nav class="bg-blue-700 text-white fixed w-full z-10 shadow-md">
-    <div class="container mx-auto flex justify-between items-center px-6 py-3">
-      <h1 class="text-2xl font-bold">Grace Silva</h1>
-      <ul class="flex space-x-6">
-        <li><a href="#home" class="hover:text-yellow-300">Home</a></li>
-        <li><a href="#project" class="hover:text-yellow-300">Project</a></li>
-        <li><a href="#contact" class="hover:text-yellow-300">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
+<h2 class="text-headline-lg-mobile md:text-headline-md font-headline-md text-on-surface">About Me</h2>
+<p class="text-caption font-caption text-on-surface-variant">Editorial Profile &amp; Academic Foundation</p>
+<div class="mt-6 flex flex-wrap gap-2">
+<span class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant/20 text-label-tag font-label-tag text-on-surface-variant">
+              Focus: Mobile Layout Design &amp; Front-End Basics
+            </span>
+<span class="px-2.5 py-1 rounded bg-surface-container border border-outline-variant/20 text-label-tag font-label-tag text-outline">
+              Cebu Eastern College
+            </span>
+</div>
+</div>
+<!-- Section Content & Editorial Callout -->
+<div class="lg:col-span-9 flex flex-col gap-8">
+<!-- Editorial Pull Quote -->
+<blockquote class="border-l-2 border-primary-container pl-6 py-3 bg-surface-container-low/60 rounded-r border-t border-b border-r border-outline-variant/10">
+<p class="text-headline-sm font-headline-sm italic text-on-surface leading-snug">
+              “I’m studying Bachelor of Science in Information Technology at Cebu Eastern College. I enjoy combining images, arranging text, and creating designs from scratch on my phone. I’m continuing to learn both design and coding through practice and class projects.”
+            </p>
+</blockquote>
+<!-- Monograph Breakdown Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 pt-4">
+<div class="p-6 bg-surface-container-low rounded border border-outline-variant/20 flex flex-col gap-2">
+<div class="flex items-center gap-2 text-primary text-label-tag font-label-tag uppercase">
+<span class="material-symbols-outlined text-lg">smartphone</span>
+<span>Mobile Creative Execution</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface mt-1">Creative Craft via Mobile Tools</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                Crafting balanced layouts, graphic hierarchy, and digital print compositions directly using mobile apps such as PixelLab with deliberate precision.
+              </p>
+</div>
+<div class="p-6 bg-surface-container-low rounded border border-outline-variant/20 flex flex-col gap-2">
+<div class="flex items-center gap-2 text-primary text-label-tag font-label-tag uppercase">
+<span class="material-symbols-outlined text-lg">code</span>
+<span>IT Academic Pathway</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface mt-1">Code &amp; Structured Systems</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+                Pursuing technical fundamentals in the BSIT program at Cebu Eastern College, integrating emerging web programming concepts with visual editorial communication.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- SKILLS SECTION -->
+<section class="border-b border-outline-variant/20 px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-16 md:py-24" id="skills">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div>
 
-  <!-- Home -->
-  <section id="home" class="pt-32 pb-20 bg-gradient-to-b from-blue-700 to-blue-500 text-white">
-    <div class="container mx-auto flex flex-col md:flex-row items-center justify-center text-center md:text-left px-6 gap-10" data-aos="fade-up">
-      <div class="w-48 h-48 md:w-64 md:h-64 rounded-full overflow-hidden shadow-lg border-4 border-yellow-300">
-        <img src="C:\Users\ajani\OneDrive\Desktop\Grace's File\EVD Portfolio\gvs.jpg" alt="Grace Silva Photo" class="w-full h-full object-cover">
-      </div>
-      <div>
-        <h2 class="text-4xl font-bold mb-2">Hi, I'm <span class="text-yellow-300">Grace Silva</span></h2>
-        <p class="text-lg mb-4">Aspiring Game Developer</p>
-        <p class="max-w-xl text-gray-100 mb-6">Welcome to my portfolio! I love creating immersive and thrilling games that challenge players and spark excitement. Here’s my featured project — <span class="font-semibold">Final Horde</span>.</p>
-        <a href="#project" class="bg-yellow-400 text-blue-900 px-6 py-3 rounded-full font-semibold hover:bg-yellow-300 transition">View Project</a>
-      </div>
-    </div>
-  </section>
+<h2 class="text-headline-lg-mobile md:text-headline-md font-headline-md text-on-surface">Skills &amp; Toolkit</h2>
+</div>
+<p class="text-body-md font-body-md text-on-surface-variant max-w-md">
+          Practical competencies and creative tools
+        </p>
+</div>
+<!-- Skills Cards (No percentages, star ratings or fake progress meters) -->
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<!-- Card 1: PixelLab -->
+<div class="p-6 rounded bg-surface-container-low border border-outline-variant/20 hover:border-primary-container transition-colors duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-label-tag font-label-tag text-primary uppercase">Tool 01</span>
+<span class="material-symbols-outlined text-on-surface-variant">design_services</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface mb-2">PixelLab</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Magazine and banner layout design
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 text-caption font-caption text-outline">
+            Primary Composition Environment
+          </div>
+</div>
+<!-- Card 2: Image composition -->
+<div class="p-6 rounded bg-surface-container-low border border-outline-variant/20 hover:border-primary-container transition-colors duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-label-tag font-label-tag text-primary uppercase">Capability 02</span>
+<span class="material-symbols-outlined text-on-surface-variant">photo_library</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface mb-2">Image composition</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Combining and adjusting images
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 text-caption font-caption text-outline">
+            Visual Balance &amp; Blending
+          </div>
+</div>
+<!-- Card 3: Typography -->
+<div class="p-6 rounded bg-surface-container-low border border-outline-variant/20 hover:border-primary-container transition-colors duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-label-tag font-label-tag text-primary uppercase">Practice 03</span>
+<span class="material-symbols-outlined text-on-surface-variant">match_word</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface mb-2">Typography</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Arranging text and visual elements
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 text-caption font-caption text-outline">
+            Hierarchy &amp; Readability Structuring
+          </div>
+</div>
+<!-- Card 4: Canva -->
+<div class="p-6 rounded bg-surface-container-low border border-outline-variant/20 hover:border-primary-container transition-colors duration-200 flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-label-tag font-label-tag text-primary uppercase">Tool 04</span>
+<span class="material-symbols-outlined text-on-surface-variant">auto_fix_high</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface mb-2">Canva</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Basic design and editing
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 text-caption font-caption text-outline">
+            Fast Asset Prototyping
+          </div>
+</div>
+<!-- Card 5: Coding -->
+<div class="p-6 rounded bg-surface-container-low border border-outline-variant/20 hover:border-primary-container transition-colors duration-200 flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+<div>
+<div class="flex items-center justify-between mb-4">
+<span class="text-label-tag font-label-tag text-primary uppercase">Technical 05</span>
+<span class="material-symbols-outlined text-on-surface-variant">terminal</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface mb-2">Coding</h3>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Beginner knowledge, currently learning
+            </p>
+</div>
+<div class="mt-6 pt-4 border-t border-outline-variant/10 text-caption font-caption text-outline">
+            BSIT Foundation &amp; Web Principles
+          </div>
+</div>
+</div>
+</section>
+<!-- FEATURED PROJECT SECTION -->
+<section class="border-b border-outline-variant/20 px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-16 md:py-24" id="projects">
+<div class="flex flex-col gap-3 mb-8">
+<div class="inline-flex items-center gap-2">
+<span class="px-2.5 py-0.5 rounded bg-secondary-container/40 border border-secondary-container text-label-tag font-label-tag text-secondary uppercase tracking-wider">
+            Featured Class Project
+          </span>
+<span class="text-caption font-caption text-on-surface-variant">// Editorial Case Monograph</span>
+</div>
+<h2 class="text-headline-lg-mobile md:text-headline-lg font-headline-lg text-on-surface">
+          The Truth Lies — Game Magazine
+        </h2>
+<p class="text-body-lg font-body-lg text-on-surface-variant max-w-3xl">
+          A magazine created for a class project featuring our horror/mystery game.
+        </p>
+</div>
+<!-- Main Project Showcase Card -->
+<div class="bg-surface-container-low rounded border border-outline-variant/25 p-6 md:p-10 flex flex-col gap-10">
+<!-- Metadata & Role Specification Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pb-8 border-b border-outline-variant/15">
+<div class="flex flex-col gap-1">
+<span class="text-label-tag font-label-tag uppercase tracking-wider text-outline">Project Role</span>
+<span class="text-title-editorial font-title-editorial text-primary font-medium">Sole Layout Designer</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-tag font-label-tag uppercase tracking-wider text-outline">Primary Tool</span>
+<span class="text-title-editorial font-title-editorial text-on-surface font-medium">PixelLab & PicsArt</span>
+</div>
+<div class="flex flex-col gap-1">
+<span class="text-label-tag font-label-tag uppercase tracking-wider text-outline">Context</span>
+<span class="text-title-editorial font-title-editorial text-on-surface font-medium">Cebu Eastern College BSIT</span>
+</div>
+</div>
+<!-- Designer Contribution & Disclaimer -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<div class="lg:col-span-7 flex flex-col gap-4">
+<h3 class="text-headline-sm font-headline-sm text-on-surface">Design Contribution &amp; Process</h3>
+<p class="text-body-md font-body-md text-on-surface-variant leading-relaxed">
+              I designed every page layout from scratch, combined and adjusted images, and arranged the text and visual elements.
+            </p>
+<p class="text-body-sm font-body-sm text-on-surface-variant">
+              Every spread was composed with an emphasis on dramatic contrast, dark atmospheric pacing, and editorial alignment to match the psychological tone of the horror/mystery game.
+            </p>
+</div>
+<div class="lg:col-span-5 bg-surface-container p-6 rounded border-l-2 border-primary-container border-t border-r border-b border-outline-variant/15 flex flex-col justify-between">
+<div>
+<span class="text-label-tag font-label-tag uppercase text-primary tracking-wider block mb-2">Team Attribution &amp; Project Note</span>
+<p class="text-caption font-caption text-on-surface-variant leading-relaxed">
+                I created all magazine layouts from scratch using PixelLab & PicsArt, combining and adjusting images and arranging the text and visual elements for our class project.
+              </p>
+</div>
+<div class="mt-4 pt-3 border-t border-outline-variant/15 text-caption font-caption text-outline">
+              Academic Monograph • Group Game Concept
+            </div>
+</div>
+</div>
+<!-- Distinct Image Asset Placeholders -->
+<div class="flex flex-col gap-4 pt-4">
+<span class="text-label-tag font-label-tag uppercase tracking-widest text-outline">Publication Gallery &amp; Assets</span>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Cover Placeholder -->
+<div class="flex flex-col gap-2">
+<div class="aspect-[3/4] w-full rounded bg-surface-container border border-dashed border-outline-variant/40 hover:border-primary-container transition-colors duration-200 relative overflow-hidden group flex flex-col items-center justify-center p-6 text-center">
+  <a
+  href="assets/cover.jpg"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="absolute inset-0 block"
+>
+  <img
+    src="assets/cover.jpg"
+    alt="The Truth Lies magazine cover"
+    class="w-full h-full object-contain"
+  />
+</a>
+<div class="relative z-10 flex flex-col items-center gap-2">
 
-  <!-- Project -->
-  <section id="project" class="py-16 bg-white">
-    <div class="container mx-auto px-6 text-center">
-      <h2 class="text-3xl font-bold mb-6" data-aos="fade-up">Final Horde</h2>
-      <p class="text-gray-700 max-w-2xl mx-auto mb-8" data-aos="fade-up" data-aos-delay="100">
-        <strong>Final Horde</strong> is a zombie survival game where players endure waves of undead enemies in a post-apocalyptic world. Use weapons, traps, and strategy to survive the onslaught and fight for humanity’s last hope.
+
+</div>
+</div>
+<span class="text-caption font-caption text-on-surface-variant text-center">The Truth Lies — Front Cover Page</span>
+</div>
+<!-- Sample Page 1 Placeholder -->
+<div class="flex flex-col gap-2">
+<div class="aspect-[3/4] w-full rounded bg-surface-container border border-dashed border-outline-variant/40 hover:border-primary-container transition-colors duration-200 relative overflow-hidden group flex flex-col items-center justify-center p-6 text-center">
+  <a
+  href="assets/Page 6.jpg"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="absolute inset-0 block"
+>
+  <img
+    src="assets/Page 6.jpg"
+    alt="The Truth Lies magazine cover"
+    class="w-full h-full object-contain"
+  />
+</a>
+<div class="relative z-10 flex flex-col items-center gap-2">
+
+
+</div>
+</div>
+<span class="text-caption font-caption text-on-surface-variant text-center">Meet the Characters</span>
+</div>
+<!-- Sample Page 2 Placeholder -->
+<div class="flex flex-col gap-2">
+<div class="aspect-[3/4] w-full rounded bg-surface-container border border-dashed border-outline-variant/40 hover:border-primary-container transition-colors duration-200 relative overflow-hidden group flex flex-col items-center justify-center p-6 text-center">
+  <a
+  href="assets/Page 5.jpg"
+  target="_blank"
+  rel="noopener noreferrer"
+  class="absolute inset-0 block"
+>
+  <img
+    src="assets/Page 5.jpg"
+    alt="The Truth Lies magazine cover"
+    class="w-full h-full object-contain"
+  />
+</a>
+<div class="relative z-10 flex flex-col items-center gap-2">
+
+
+</div>
+</div>  
+<span class="text-caption font-caption text-on-surface-variant text-center">Meet Detective Adrian Vale</span>
+</div>
+</div>
+</div>
+<!-- Action & Integration Guide -->
+<div class="pt-6 border-t border-outline-variant/15 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+<div class="flex flex-col gap-1">
+<span class="text-label-tag font-label-tag uppercase tracking-wider text-outline">Document Access</span>
+<span class="text-caption text-on-surface-variant">Read the complete magazine.</span>
+</div>
+<a class="inline-flex items-center gap-2 bg-secondary-container hover:bg-primary-container text-white px-6 py-3 rounded-lg text-label-tag font-label-tag uppercase tracking-wider font-semibold transition-all duration-200 shadow-md" href="assets/TTL-Magazine.pdf" target="_blank">
+<span>View Magazine PDF</span>
+<span class="material-symbols-outlined text-lg">picture_as_pdf</span>
+</a>
+</div>
+</div>
+</section>
+<!-- GAME AND UPCOMING SYSTEM -->
+<section class="border-b border-outline-variant/20 px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-16 md:py-24">
+
+  <h2 class="text-headline-lg-mobile md:text-headline-md font-headline-md text-on-surface mb-8">
+    More Projects
+  </h2>
+
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+    <!-- THE TRUTH LIES GAME -->
+    <article class="p-6 md:p-8 bg-surface-container-low border border-outline-variant/30 rounded-xl flex flex-col gap-5">
+
+      <p class="text-label-tag font-label-tag text-primary uppercase tracking-widest">
+        Class Game Project
       </p>
 
-      <div class="max-w-3xl mx-auto bg-gray-100 rounded-2xl shadow-lg overflow-hidden" data-aos="zoom-in">
-        <img src="c:\Users\ajani\OneDrive\Desktop\Grace's File\EVD Portfolio\gamephoto.jpeg" alt="Final Horde Screenshot" class="w-full h-64 object-cover">
-        <div class="p-6">
-          <h3 class="text-xl font-semibold mb-2">Game Overview</h3>
-          <p class="text-sm text-gray-600 mb-4">A 3D survival shooter featuring realistic maps, AI-driven zombies, and weapon upgrades. Players must manage health, ammo, and resources to survive each wave of the horde.</p>
-          <a href="https://www.roblox.com/games/123051230205082/" target="_blank" class="text-blue-700 hover:underline">🎮 Play Game →</a>
-        </div>
+      <h3 class="text-headline-md font-headline-md text-on-surface">
+        The Truth Lies
+      </h3>
+
+      <p class="text-body-md text-on-surface-variant">
+        A psychological horror and mystery investigation game
+        set at Blackwood Hotel. Players investigate a murder
+        through evidence analysis, suspect interviews, and decisions.
+      </p>
+
+      <div class="border-l-2 border-primary-container pl-4">
+        <p class="text-label-tag uppercase text-primary mb-2">
+          My Role
+        </p>
+        <p class="text-on-surface">
+          UI/UX &amp; Graphic Designer
+        </p>
       </div>
-    </div>
-  </section>
 
-  <!-- Contact -->
-  <section id="contact" class="py-16 bg-gradient-to-b from-blue-600 to-blue-800 text-white text-center">
-    <div data-aos="fade-up">
-      <h2 class="text-3xl font-bold mb-4">Contact Me</h2>
-      <p class="mb-8 text-lg">Let’s connect on social media or through email for collaboration and future projects!</p>
-      
-      <div class="flex justify-center space-x-6 text-3xl">
-        <a href="https://facebook.com/yourprofile" target="_blank" class="hover:text-yellow-300"><i class="fab fa-facebook"></i></a>
-        <a href="https://instagram.com/yourprofile" target="_blank" class="hover:text-yellow-300"><i class="fab fa-instagram"></i></a>
-        <a href="mailto:gracesilva@example.com" class="hover:text-yellow-300"><i class="fas fa-envelope"></i></a>
+      <p class="text-body-sm text-on-surface-variant">
+        I designed the game’s user interface, environment visuals,
+        icons, and interface elements.
+      </p>
+
+      <p class="text-caption text-outline border-t border-outline-variant/20 pt-4">
+        A working version has been created.
+        A public playable link is not yet available.
+      </p>
+
+    </article>
+
+    <!-- HEALTHSCAN -->
+    <article class="p-6 md:p-8 bg-surface-container-low border border-outline-variant/30 rounded-xl flex flex-col gap-5">
+
+      <p class="text-label-tag font-label-tag text-primary uppercase tracking-widest">
+        Upcoming Capstone Project
+      </p>
+
+      <h3 class="text-headline-md font-headline-md text-on-surface">
+        HealthScan
+      </h3>
+
+      <p class="text-body-sm text-secondary-fixed-dim">
+        Research &amp; Manuscript Stage
+      </p>
+
+      <p class="text-body-md text-on-surface-variant">
+        A proposed AI-powered mobile food health analysis and
+        safe food recommendation system for Lapu-Lapu City.
+        It aims to help users understand packaged-food ingredients
+        and identify options suited to their health conditions,
+        allergies, and dietary preferences.
+      </p>
+
+      <div class="border-l-2 border-primary-container pl-4">
+        <p class="text-label-tag uppercase text-primary mb-2">
+          My Contribution
+        </p>
+        <p class="text-on-surface">
+          Collaborative Research &amp; Manuscript Preparation
+        </p>
       </div>
-    </div>
-  </section>
 
-  <!-- Footer -->
-  <footer class="bg-blue-900 text-gray-200 text-center py-4">
-    <p>&copy; 2025 Grace Silva | Final Horde Portfolio</p>
-  </footer>
+      <p class="text-body-sm text-on-surface-variant">
+        I work with my team in preparing and writing
+        the research manuscript.
+      </p>
 
-  <script>
-    AOS.init({ duration: 800, offset: 120 });
+      <p class="text-caption text-outline border-t border-outline-variant/20 pt-4">
+        The application has not yet been developed.
+        The described features are planned.
+      </p>
+
+    </article>
+
+  </div>
+</section>
+<!-- PERSONAL GRAPHIC EDITS -->
+<section
+  id="personal-edits"
+  class="border-b border-outline-variant/20 px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-16 md:py-24"
+>
+  <p class="text-label-tag font-label-tag text-primary uppercase tracking-widest mb-3">
+    Personal Creative Work
+  </p>
+
+  <h2 class="text-headline-lg-mobile md:text-headline-md font-headline-md text-on-surface mb-4">
+    Personal Graphic Edits
+  </h2>
+
+  <p class="text-body-md text-on-surface-variant max-w-2xl mb-3">
+    A collection of fan edits I created for role-play profiles,
+    combining character images, typography, backgrounds,
+    and visual effects.
+  </p>
+
+  <p class="text-body-sm text-primary mb-8">
+    Tools: PixelLab &amp; PicsArt
+  </p>
+
+  <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+    <figure class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden">
+      <a href="assets/edit 1.jpg" target="_blank" rel="noopener noreferrer">
+        <img
+          src="assets/edit 1.jpg"
+          alt="Red and black role-play character layout with layered text"
+          class="w-full aspect-square object-contain"
+          loading="lazy"
+        />
+      </a>
+      <figcaption class="p-5 text-body-sm text-on-surface">
+        Red &amp; Black Character Layout
+      </figcaption>
+    </figure>
+
+    <figure class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden">
+      <a href="assets/edit 3.jpg" target="_blank" rel="noopener noreferrer">
+        <img
+          src="assets/edit 3.jpg"
+          alt="Minimal character edit with a light blue background"
+          class="w-full aspect-square object-contain"
+          loading="lazy"
+        />
+      </a>
+      <figcaption class="p-5 text-body-sm text-on-surface">
+        Minimal Blue Character Edit
+      </figcaption>
+    </figure>
+
+    <figure class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden">
+      <a href="assets/edit 4.jpg" target="_blank" rel="noopener noreferrer">
+        <img
+          src="assets/edit 4.jpg"
+          alt="Green fantasy character composition with decorative text and effects"
+          class="w-full aspect-square object-contain"
+          loading="lazy"
+        />
+      </a>
+      <figcaption class="p-5 text-body-sm text-on-surface">
+        Green Fantasy Composition
+      </figcaption>
+    </figure>
+    <figure class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden">
+      <a href="assets/edit 7.jpg" target="_blank" rel="noopener noreferrer">
+        <img
+          src="assets/edit 7.jpg"
+          alt="Red and black character poster with layered typography"
+          class="w-full aspect-square object-contain"
+          loading="lazy"
+        />
+      </a>
+      <figcaption class="p-5 text-body-sm text-on-surface">
+        Crimson Character Poster
+      </figcaption>
+    </figure>
+    
+    <figure class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden">
+      <a href="assets/edit 8.jpg" target="_blank" rel="noopener noreferrer">
+        <img
+          src="assets/edit 8.jpg"
+          alt="Monochrome portrait edit with geometric overlays and typography"
+          class="w-full aspect-square object-contain"
+          loading="lazy"
+        />
+      </a>
+      <figcaption class="p-5 text-body-sm text-on-surface">
+        Monochrome Portrait Composition
+      </figcaption>
+    </figure>
+    
+    <figure class="bg-surface-container-low border border-outline-variant/30 rounded-xl overflow-hidden">
+      <a href="assets/edit 9.jpg" target="_blank" rel="noopener noreferrer">
+        <img
+          src="assets/edit 9.jpg"
+          alt="Dark red manga collage with decorative borders and text"
+          class="w-full aspect-square object-contain"
+          loading="lazy"
+        />
+      </a>
+      <figcaption class="p-5 text-body-sm text-on-surface">
+        Dark Manga Collage
+      </figcaption>
+    </figure>
+
+  </div>
+
+  <p class="text-caption text-on-surface-variant mt-6">
+    Personal fan edits. My contribution is the layout and image editing;
+    the original character artwork belongs to its respective creators.
+  </p>
+</section>
+<!-- CONTACT SECTION -->
+<section class="px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-16 md:py-24" id="contact">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Section Header -->
+<div class="lg:col-span-4 flex flex-col gap-4">
+
+<h2 class="text-headline-lg-mobile md:text-headline-md font-headline-md text-on-surface">Get in Touch</h2>
+<p class="text-body-md font-body-md text-on-surface-variant">
+            Contact &amp; Connect with Grace V. Silva for creative collaborations, academic discussions, or design inquiries.
+          </p>
+<div class="mt-4 p-5 rounded bg-surface-container-low border border-outline-variant/20">
+<span class="text-label-tag font-label-tag uppercase text-primary tracking-wider block mb-1">Academic Affiliation</span>
+<p class="text-body-sm font-body-sm text-on-surface font-medium">Bachelor of Science in Information Technology</p>
+<p class="text-caption font-caption text-on-surface-variant">Cebu Eastern College • Cebu City, Philippines</p>
+</div>
+</div>
+<!-- Contact Connection Cards (Strictly No Fake Forms) -->
+<div class="lg:col-span-8 flex flex-col gap-6">
+<!-- Public Email Card -->
+<div class="p-6 md:p-8 rounded bg-surface-container-low border border-outline-variant/20 hover:border-primary-container transition-colors duration-200 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex flex-col gap-2">
+<div class="flex items-center gap-2 text-primary">
+<span class="material-symbols-outlined text-xl">mail</span>
+<span class="text-label-tag font-label-tag uppercase tracking-wider">Direct Inquiries</span>
+</div>
+<h3 class="text-title-editorial font-title-editorial text-on-surface font-mono">graceoh98s@gmail.com</h3>
+<p class="text-caption font-caption text-on-surface-variant">Send an email for project or design inquiries.</p>
+</div>
+<a class="inline-flex items-center justify-center gap-2 border border-outline-variant/40 hover:border-primary hover:text-primary px-5 py-2.5 rounded text-label-tag font-label-tag uppercase tracking-wider text-on-surface transition-colors duration-200 self-start md:self-auto" href="mailto:graceoh98s@gmail.com">
+<span>Send Email</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</a>
+</div>
+<!-- GitHub Profile Card -->
+
+<!-- Academic Verification Note -->
+<div class="p-4 rounded border border-outline-variant/15 bg-surface-container-lowest flex items-center justify-between text-caption font-caption text-on-surface-variant">
+<span>Institutional Record: Cebu Eastern College (CEC) BSIT</span>
+<span class="text-outline">IT Student</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component (from Shared Components JSON) -->
+<footer class="bg-surface-container-lowest dark:bg-surface-container-lowest docked full-width bottom border-t border-outline-variant/20 dark:border-outline-variant/20 flat no shadows">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-gutter-mobile md:px-margin max-w-[1360px] mx-auto py-space-lg gap-4 text-body-sm font-body-sm text-on-surface-variant dark:text-on-surface-variant">
+<!-- Copyright text exact from JSON & prompt requirements -->
+<p class="text-center md:text-left text-body-sm font-body-sm">
+        © 2026 Grace V. Silva — Cebu Eastern College BSIT. Curated Editorial Monograph.
+      </p>
+<!-- Navigation & Action Links exact from JSON -->
+<div class="flex flex-wrap items-center gap-6 text-label-tag font-label-tag tracking-wider uppercase">
+<a class="hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#home">Editorial Index</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#about">Academic Archive</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#skills">Skills</a>
+<a class="hover:text-primary dark:hover:text-primary transition-colors duration-200" href="#contact">Direct Inquiries</a>
+<a class="inline-flex items-center gap-1 text-primary hover:text-white transition-colors duration-200 pl-2" href="#home">
+<span>Top</span>
+<span class="material-symbols-outlined text-sm">arrow_upward</span>
+</a>
+</div>
+</div>
+</footer>
+<!-- Vanilla JavaScript for Interactive Drawer and Smooth Anchor Interaction -->
+<script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const menuToggleBtn = document.getElementById('menu-toggle-btn');
+      const menuCloseBtn = document.getElementById('menu-close-btn');
+      const navDrawer = document.getElementById('nav-drawer');
+      const drawerBackdrop = document.getElementById('drawer-backdrop');
+      const drawerLinks = document.querySelectorAll('.drawer-link');
+      function openDrawer() {
+        navDrawer.classList.remove('translate-x-full');
+        drawerBackdrop.classList.remove('hidden');
+        setTimeout(() => {
+          drawerBackdrop.classList.remove('opacity-0');
+        }, 10);
+        document.body.style.overflow = 'hidden';
+      }
+      function closeDrawer() {
+        navDrawer.classList.add('translate-x-full');
+        drawerBackdrop.classList.add('opacity-0');
+        setTimeout(() => {
+          drawerBackdrop.classList.add('hidden');
+        }, 300);
+        document.body.style.overflow = '';
+      }
+      if (menuToggleBtn) {
+        menuToggleBtn.addEventListener('click', openDrawer);
+      }
+      if (menuCloseBtn) {
+        menuCloseBtn.addEventListener('click', closeDrawer);
+      }
+      if (drawerBackdrop) {
+        drawerBackdrop.addEventListener('click', closeDrawer);
+      }
+      drawerLinks.forEach(link => {
+        link.addEventListener('click', closeDrawer);
+      });
+      // Accessible ESC key listener to close drawer
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !navDrawer.classList.contains('translate-x-full')) {
+          closeDrawer();
+        }
+      });
+    });
   </script>
-</body>
-</html>
+</body></html>
